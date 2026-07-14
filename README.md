@@ -1,4 +1,5 @@
 # 📊 Churn Analysis and Customer Intelligence
+![p](https://github.com/agenticanalyst/Churn-sales-analysis/blob/main/ChatGPT%20Image%20Jul%2015%2C%202026%2C%2002_04_20%20AM.png)
 
 ## 📌 Overview
 
